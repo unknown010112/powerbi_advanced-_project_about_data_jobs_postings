@@ -1,4 +1,4 @@
-# Data Jobs Dashboard w/ Power BI
+# Data Jobs Dashboard  Power BI
 
 ![dashboard overview](dashboards_gif/Project1_Dashboard_Overview.gif)
 
